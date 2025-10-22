@@ -1,0 +1,858 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    overflow-x: hidden;
+}
+
+section {
+    width: 100%;
+    height: 100vh;
+}
+section nav .main-nav{
+    display: flex;
+    position: fixed;
+    text-align: center;
+    align-items: center;
+    justify-content: space-around;
+    background-color: white;
+    left: 0;
+    right: 0;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    z-index: 1000;
+}
+section nav .main-nav .logo img {
+    width: 150px;
+    cursor: pointer;
+    margin: 7px 0;
+}
+section nav .main-nav ul {
+    list-style: none;
+}
+section nav .main-nav ul li {
+    display: inline-block;
+    margin: 0 17px;
+}
+section nav .main-nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 17px;
+    transition: 0.1s;
+}
+section nav .main-nav ul li a::after {
+    content: '';
+    height: 2px;
+    width: 0;
+    display: block;
+    background: green;
+    transition: 0.2s linear;
+}
+section nav .main-nav ul li a:hover::after {
+    width: 100%;
+}
+section nav .main-nav ul li a:hover {
+    color: green;
+}
+section nav .main-nav .icon i {
+    font-size: 20px;
+    color: black;
+    margin: 0 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+section nav .main-nav .icon i:hover {
+    color: green;
+}
+
+
+section main {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    top: 100px;
+}
+section main .foto-utama {
+    width: 700px;
+    position: relative;
+    left: 70px;
+    height: 80vh;
+}
+section main .foto-utama .Background {
+    width: 500px;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    margin-left: 80px;
+    margin-top: 20px;
+    display: flex;
+}
+section main .foto-utama .Picture {
+    border-radius: 50%;
+
+}
+section main .text-utama h1 {
+    font-size: 45px;
+    position: relative;
+    top: -120px;
+    left: 84px;
+}
+section main .text-utama h1 span {
+    color: green;
+    font-family: mv boli;
+    line-height: 22px;
+    font-size: 50px;
+}
+
+section p {
+    width: 630px;
+    text-align: justify;
+    position: relative;
+    left: 100px;
+    bottom: 200px;
+    line-height: 22px;
+    font-weight: 500;
+    font-size: 17px;
+}
+section p span {
+    font-weight: bold;
+    font-size: 20px;
+    font-size: 18px;
+}
+
+section button {
+    background-color: green;
+    position: relative;
+    left: 100px;
+    bottom: 150px;
+    width: 150px;
+    cursor: pointer;
+    padding: 12px 25px;
+    border: 0;
+    font-weight: 700;
+    border-radius: 18px;
+}
+section button a {
+    color: white;
+    margin-left: 5px;
+    text-decoration: none;
+}
+section button i {
+    color: white;
+    transition: 0.3s;
+}
+section button:hover i {
+    transform: translateX(7px);
+}
+
+.about {
+    width: 100%;
+    height: 100vh;
+    padding: 0 0;
+    padding-top: 40px;
+}
+.about .utama-about {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.about .utama-about .foto-about img {
+    width: 525px;
+    position: relative;
+    top: 60px;
+    margin: 0px 30px;
+    margin-right: 60px;
+    border-radius: 12px;
+}
+.about .utama-about .text-about h1 span {
+    color: green;
+    font-family: mv boli;
+}
+.about .utama-about .text-about h1 {
+    font-size: 55px;
+    position: relative;
+    padding-top: 60px;
+    bottom: 50px;
+}
+.about .utama-about .text-about h3 {
+    font-size: 30px;
+    margin: 0 0 50px 0;
+}
+.about .utama-about .text-about p {
+    width: 650px;
+    text-align: justify;
+    margin-right: 30px;
+    line-height: 22px;
+}
+.about .about-btn {
+    background-color: green;
+    padding: 12px 25px;
+    text-decoration: none;
+    color: white;
+    position: relative;
+    float: right;
+    bottom: 50px;
+    right: 550px;
+    font-weight: 800;
+    font-size: 13px;
+    border-radius: 18px;
+}
+.about-btn {
+    color: white;
+    margin-left: 5px;
+    text-decoration: none;
+}
+.about-btn i {
+    color: white;
+    transition: 0.3s;
+}
+.about-btn:hover i {
+    transform: translateX(7px);
+}
+
+
+
+menu {
+    width: 100%;
+    padding: 70px 0;
+}
+menu h1 {
+    font-size: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+menu h1 span {
+    color: green;
+    margin-left: 15px;
+    font-family: mv boli;
+}
+menu h1 span::after {
+    content: '';
+    width: 100%;
+    height: 2px;
+    background-color: green;
+    display: block;
+    position: relative;
+    bottom: 15px;
+}
+
+menu .all-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-gap: 15px;
+    align-items: center;
+}
+menu .menu-card {
+    width: 95%;
+    margin: 0 auto;
+
+}
+menu .menu-card .menu-no {
+    width: 325px;
+    height: 500px;
+    padding-top: 10px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+menu .menu-card .menu-no .menu-img {
+    width: 300px;
+    height: 230px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+menu .menu-card .menu-no .menu-img img {
+    width: 100%;
+    object-fit: cover;   
+    object-position: center;
+    transition: 0.3s;
+}
+menu .menu-card .menu-no .menu-img:hover img {
+    transform: scale(1.1);
+}
+menu .menu-card .menu-no .menu-heart {
+    width: 45px;
+    height: 45px;
+    float: right;
+    position: relative;
+    top: -240px;
+    right: -8px;
+    opacity: 0;
+    border-radius: 7px;
+    color: white;
+    transition: 0.3s;
+}
+menu .menu-card .menu-no:hover .menu-heart {
+    position: relative;
+    top: -230px;
+    right: 15px;
+    opacity: 1;
+}
+menu .menu-card .menu-no .menu-heart i {
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 50px;
+    color: white;
+    cursor: pointer;
+    text-shadow: 0 0 6px black;
+    transition: 0.3s;
+}
+menu .menu-card .menu-no .menu-heart i:hover {
+    color: green;
+}
+menu .menu-card .menu-no .menu-info h2 {
+    width: 60%;
+    text-align: center;
+    margin: 10px auto;
+    font-size: 25px;
+    color: green;
+}
+menu .menu-card .menu-no .menu-info p {
+    text-align: center;
+    margin-top: 8px;
+    line-height: 21px;
+    font-size: 16px;
+    width: 250px;
+    margin-left: 11.5%;
+}
+menu .menu-card .menu-no .menu-info h3 {
+    text-align: center;
+    margin-top: 10px;
+}
+menu .all-card .menu-card .menu-no .menu-icon {
+    color: green;
+    text-align: center;
+    margin: 10px 0 10px 0;
+}
+menu .all-card .menu-card .menu-no .menu-btn {
+    display: block;
+    width: 200px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 18px;
+    font-family: sans-serif;
+    text-decoration: none;
+    color: #333;
+    border: 2px solid #333;
+    letter-spacing: 2px;
+    text-align: center;
+    position: relative;
+    transition: all .35s;
+    align-items: center;
+    z-index: 1;
+    margin-left: 62px;
+}  
+menu .all-card .menu-card .menu-no .menu-btn span {
+    position: relative;
+    z-index: 2;
+}
+menu .all-card .menu-card .menu-no .menu-btn::after {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: green;
+    transition: all .35s;
+}
+menu .all-card .menu-card .menu-no .menu-btn:hover {
+    color: white;
+}
+menu .all-card .menu-card .menu-no .menu-btn:hover::after {
+    width: 100%;
+}
+
+
+.gallary {
+    width: 100%;
+    padding: 70px 0;
+}
+.gallary h1 {
+    font-size: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.gallary h1 span {
+    margin-left: 15px;
+    color: green;
+    font-family: mv boli;
+}
+.gallary h1 span::after {
+    content: '';
+    width: 100%;
+    height: 2px;
+    background-color: green;
+    display: block;
+    position: relative;
+    bottom: 15px;
+}
+
+.gallary .gallary-kotak {
+    width: 95%;
+    margin: 10px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 20px;
+}
+.gallary .gallary-kotak .gallary-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: black;
+}
+.gallary .gallary-kotak .gallary-img img {
+    width: 100%;
+    transition: 0.3s;
+    height: 300px;
+}
+.gallary .gallary-kotak .gallary-img:hover img {
+    opacity: 0.55;
+}
+.gallary .gallary-kotak .gallary-img h3 {
+    position: absolute;
+    font-size: 35px;
+    margin-bottom: 130px;
+    color: rgb(106, 214, 106);
+    font-family: montserrat;
+    z-index: 5;
+    opacity: 0;
+    transition: 0.3s;
+}
+.gallary .gallary-kotak .gallary-img:hover h3 {
+    opacity: 1;
+}
+.gallary .gallary-kotak .gallary-img p {
+    position: absolute;
+    width: 350px;
+    margin-top: 30px;
+    text-align: center;
+    color: white;
+    line-height: 22px;
+    opacity: 0;
+    font-weight: 600;
+    z-index: 5;
+    transition: 0.3s;
+}
+.gallary .gallary-kotak .gallary-img:hover p {
+    opacity: 1;
+}
+.gallary .gallary-kotak .gallary-img .gallary-btn {
+    position: absolute;
+    margin-top: 180px;
+    color: white;
+    background-color: rgb(100, 212, 100);
+    padding: 7px 25px;
+    text-decoration: none;
+    opacity: 0;
+    transform: translateY(45px);
+    font-family: montserrat;
+    font-weight: 500;
+    z-index: 5;
+    transition: 0.3s;
+}
+.gallary .gallary-kotak .gallary-img:hover .gallary-btn{
+    opacity: 1;
+    transform: translateY(0);
+}
+.gallary-img .gallary-btn i {
+    transition: 0.3s;
+}
+.gallary-img .gallary-btn:hover i {
+    transform: translateX(7px);
+}
+
+
+
+
+
+.review {
+    width: 100%;
+    height: 100vh;
+    padding: 70px 0;
+    margin-bottom: 140px;
+}
+.review h1 {
+    font-size: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.review h1 span {
+    margin-left: 15px;
+    color: green;
+    font-family: mv boli;
+}
+.review h1 span::after {
+    content: '';
+    width: 100%;
+    height: 2px;
+    background-color: green;
+    display: block;
+    position: relative;
+    bottom: 15px;
+}
+.review .review-kotak {
+    width: 95%;
+    margin: 70px auto;
+    display: flex;
+}
+.review .review-kotak .review-card {
+    width: 350px;
+    height: 485px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    border-radius: 8px;
+    padding: 8px 20px;
+    margin: 0 8px;
+}
+.review .review-kotak .review-card .review-profil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    transition: 0.3s;
+}
+.review .review-kotak .review-card:hover .review-profil {
+    transform: translateY(-60px);
+}
+.review .review-kotak .review-card .review-profil img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 5px solid #cccccc;
+}
+.review .review-kotak .review-card .review-text {
+    text-align: center;
+}
+.review .review-kotak .review-card .review-text .name {
+    color: black;
+    transition: 0.3s;
+
+}
+.review .review-kotak .review-card:hover .review-text .name {
+    transform: translateY(-50px);
+}
+.review .review-kotak .review-card .review-text .review-icon {
+    color: green;
+    transition: 0.3s;
+}
+.review .review-kotak .review-card:hover .review-text .review-icon {
+    transform: translateY(-30px);
+}
+.review .review-kotak .review-card .review-text .review-social i {
+    margin: 5px 1px;
+    font-size: 15px;
+    opacity: 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.review .review-kotak .review-card:hover .review-text .review-social i {
+    opacity: 1;
+    transform: translateY(-8px);
+}
+.review .review-kotak .review-card .review-text p {
+    text-align: center;
+    line-height: 22px;
+    transition: 0.3s;
+}
+.review .review-kotak .review-card:hover .review-text p {
+    margin-top: 5px;
+}
+
+
+
+
+.order {
+    width: 100%;
+    height: 100vh;
+    padding: 70px 0;
+}
+.order h1 {
+    font-size: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.order h1 span {
+    margin-right: 15px;
+    color: green;
+    font-family: mv boli;
+}
+.order h1 span::after {
+    content: '';
+    width: 100%;
+    height: 2px;
+    background-color: green;
+    display: block;
+    position: relative;
+    bottom: 15px;
+}
+.order .order-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.order .order-main .order-img img{
+    width: 450px;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+.order .order-main form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 0 10px;
+}
+.order .order-main form .input p {
+    line-height: 25px;
+    font-weight: bold;
+}
+.order .order-main form .input {
+    margin: 5px;
+}
+.order .order-main form .input input {
+    width: 300px;
+    height: 35px;
+    padding: 0 10px;
+    border: 2px solid #cccccc;
+    background-color: #eeeeee;
+    outline: none;
+    border-radius: 3px;
+}
+.order .order-main form .input input:focus {
+    border: 2px solid green;
+}
+
+.order .order-main form .order-btn {
+    padding: 10px 0;
+    background-color: green;
+    color: white;
+    width: 40%;
+    text-align: center;
+    margin-top: 20px;
+    text-decoration: none;
+}
+.order .order-main form .order-btn {
+    display: block;
+    width: 200px;
+    height: 40px;
+    line-height: 40px;
+    font-size: 18px;
+    font-family: sans-serif;
+    text-decoration: none;  
+    background-color: white;
+    color: #333;
+    border: 2px solid #333;
+    letter-spacing: 2px;
+    text-align: center;
+    position: relative;
+    transition: all .35s;
+    align-items: center;
+    z-index: 1;
+    margin-left: 5px;
+}  
+.order .order-main form .order-btn span {
+    position: relative;
+    z-index: 2;
+    font-weight: 14px;
+    top: -11px;
+}
+.order .order-main form .order-btn::after {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: green;
+    transition: all .35s;
+}
+.order .order-main form .order-btn:hover {
+    color: white;
+}
+.order .order-main form .order-btn:hover::after {
+    width: 100%;
+}
+
+
+
+.team {
+    width: 100%;
+    height: 90vh;
+    background-image: url(image/);
+    background-size: cover;
+    background-position: center;
+    margin-top: 30px;
+}
+.team h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+.team h1 span {
+    color: green;
+    margin-left: 15px;
+    font-family: mv boli;
+}
+.team h1 span::after {
+    content: '';
+    width: 100%;
+    height: 2px;
+    background-color: green;
+    display: block;
+    position: relative;
+    bottom: 15px;
+}
+.team .team-kotak {
+    width: 95%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 13%;
+}
+.team .team-kotak .profil {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    margin: 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 0 8px rgba(0,0,0,0.5);
+    transition: 0.4s;
+}
+.team .team-kotak .profil:hover {
+    border-radius: 20px;
+    height: 320px;
+}
+.team .team-kotak .profil img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 0 8px rgba(0,0,0,0.5);
+    z-index: 2;
+    transition: 0.4s;
+}
+.team .team-kotak .profil:hover img {
+    border-radius: 20px;
+    margin-top: -230px;
+}
+.team .team-kotak .profil .info {
+    position: absolute;
+    text-align: center;
+    top: 25%
+    transition: 1s;
+    opacity: 0;
+}
+.team .team-kotak .profil:hover .info {
+    top: 60%;
+    opacity: 1;
+}
+.team .team-kotak .profil .info .name {
+    color: green;
+    margin-bottom: 15px;
+}
+.team .team-kotak .profil .info .bio {
+    width: 70%;
+    text-align: center;
+    margin: 0 auto 10px auto;
+}
+.team .team-kotak .profil .info .team-icon i {
+    margin: 10px 5px 5px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.team .team-kotak .profil .info .team-icon i:hover {
+    color: green;
+}
+
+
+
+
+footer {
+    width: 100%;
+    padding: 30px 0 0 20px;
+    background-color: #eeeeee;
+}
+footer .footer-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
+footer .footer-main .footer-tag p {
+    transition: 0.25s;
+    cursor: pointer;
+}
+footer .footer-main .footer-tag p:hover {
+    color: green;
+}
+footer .footer-main .footer-tag p a {
+    text-decoration: none;
+    color: black;
+    transition: 0.25s;
+}
+footer .footer-main .footer-tag p a:hover {
+    color: green;
+}
+footer .footer-main .footer-tag {
+    text-align: center;
+}
+footer .footer-main .footer-tag h2 {
+    color: black;
+    margin-bottom: 25px;
+    font-size: 30px
+}
+footer .footer-main .footer-tag p {
+    margin: 10px 0;
+}
+footer .footer-main .footer-tag i {
+    margin: 0 5px;
+    cursor: pointer;
+}
+footer .footer-main .footer-tag i:hover {
+    color: green;
+}
+
+footer .AKHIR {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+footer .AKHIR span {
+    color: green;
+    margin-left: 10px;
+}
+
+::-webkit-scrollbar {
+    width: 13px;
+}
+::-webkit-scrollbar-track {
+    border-radius: 15px;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.5);
+}
+::-webkit-scrollbar-thumb {
+    background: green;
+    border-radius: 15px;
+}
